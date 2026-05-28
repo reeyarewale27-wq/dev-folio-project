@@ -16,6 +16,9 @@
     transform:scale(1.05) ;
     transition: 0.3s;
 }
+.nav-link:hover{
+    color:yellow !important;
+}
 #contact{
     background-color: #f8f9fa;
 }
